@@ -1,26 +1,26 @@
 class Cfshare < Formula
   desc "Share local files via Cloudflare Tunnel with one command"
   homepage "https://github.com/bunnyf/cfshare"
-  version "1.1.0"
+  version "1.2.1"
   license "GPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/bunnyf/cfshare/releases/download/v1.1.0/cfshare_darwin_arm64.tar.gz"
-      sha256 "e0b9da9c556e7d61d6e2d7ce6d3e85826e439904a55fbe1b897692239223e1f8"
+      url "https://github.com/bunnyf/cfshare/releases/download/v1.2.1/cfshare_darwin_arm64.tar.gz"
+      sha256 "6519dff3ed15774226f6bb720c6acf55288afcf533ae70a8587075cce250d1c2"
     else
-      url "https://github.com/bunnyf/cfshare/releases/download/v1.1.0/cfshare_darwin_amd64.tar.gz"
-      sha256 "1dc87b82e547da5691b95ee3c50b9b0ca425dba7749a4bb100fb0e5159bdbf64"
+      url "https://github.com/bunnyf/cfshare/releases/download/v1.2.1/cfshare_darwin_amd64.tar.gz"
+      sha256 "85672485a6658d3677fe5cdfc51a9a4478fbc38f919b974e71d400cfa5493f19"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/bunnyf/cfshare/releases/download/v1.1.0/cfshare_linux_arm64.tar.gz"
-      sha256 "f8bda1adc40fbf39b7d71390e744e4a32134dbea805f8dd7a1ba8de003ce7b31"
+      url "https://github.com/bunnyf/cfshare/releases/download/v1.2.1/cfshare_linux_arm64.tar.gz"
+      sha256 "ac5535c3d239aa7e7e0bef81eef9d2f5b05985d453c41bd466f92cb80fb34366"
     else
-      url "https://github.com/bunnyf/cfshare/releases/download/v1.1.0/cfshare_linux_amd64.tar.gz"
-      sha256 "b14dcb3847abe24f5e058517083d70298fa754309a47b6e4bcaebd497bcae853"
+      url "https://github.com/bunnyf/cfshare/releases/download/v1.2.1/cfshare_linux_amd64.tar.gz"
+      sha256 "f4061a86a0b14398a1b0c19a8eaa733f93fdc6c536c3224748f01796d24c8eac"
     end
   end
 
